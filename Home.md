@@ -1,4 +1,4 @@
-Test Machine 1:
+# Test Machine 1:
 * Hardware: MacBook Pro (Retina, Mid 2012)
 * OS: OSX 10.13.2 (17C88) (High Sierra)
 * CPU: 2.6 GHz Intel Core i7-3720QM
@@ -7,6 +7,7 @@ Test Machine 1:
 Mutex (10,000,000 iterations)
 
 Threads | Lock+Unlock / sec | Bounces / sec
+------- | ----------------- | -------------
 1 | 41,883,723 | 0
 2 | 366,308 | 167,343
 4 | 148,682 | 148,681
@@ -15,6 +16,7 @@ Threads | Lock+Unlock / sec | Bounces / sec
 OSSpinLock (100,000,000 iterations)
 
 Threads | Lock+Unlock / sec | Bounces / sec
+------- | ----------------- | -------------
 1 | 62,914,271 | 0
 2 | 62,672,113 | 5,741
 4 | 32,678,327 | 587,145
@@ -23,6 +25,7 @@ Threads | Lock+Unlock / sec | Bounces / sec
 os_unfair_lock (100,000,000 iterations)
 
 Threads | Lock+Unlock / sec | Bounces / sec
+------- | ----------------- | -------------
 1 | 47,103,412 | 0
 2 | 11,393,613 | 5,812
 4 | 14,264,600 | 825,999
@@ -32,7 +35,7 @@ Threads | Lock+Unlock / sec | Bounces / sec
 ***
 
 
-Test Machine 2:
+# Test Machine 2:
 * Hardware: c4.8xlarge
 * OS: Amazon Linux amzn-ami-hvm-2017.09.1.20171120-x86_64-gp2 (ami-a51f27c5)
 * Kernel: Linux 4.9.62
@@ -41,4 +44,10 @@ Test Machine 2:
 
 Mutex ()
 
+Threads | Lock+Unlock / sec | Bounces / sec
+------- | ----------------- | -------------
+
 pthread_spinlock_t ()
+
+Threads | Lock+Unlock / sec | Bounces / sec
+------- | ----------------- | -------------
