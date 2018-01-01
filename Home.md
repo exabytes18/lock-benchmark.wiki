@@ -42,12 +42,17 @@ Threads | Lock+Unlock / sec | Bounces / sec
 * CPU: Intel(R) Xeon(R) CPU E5-2666 v3 @ 2.90GHz
 * RAM: 60 GB
 
-Mutex ()
+Mutex (10,000,000 iterations)
 
 Threads | Lock+Unlock / sec | Bounces / sec
 ------- | ----------------- | -------------
+1 | 44,796,357 | 0
+2 | 19,348,824 | 1,477,501
+4 | 9,953,768 | 2,592,741
+8 | 10,268,283 | 1,640,936
+16 | 12,751,435 | 1,271,670
 
-pthread_spinlock_t ()
+pthread_spinlock_t (100,000,000 iterations)
 
 Threads | Lock+Unlock / sec | Bounces / sec
 ------- | ----------------- | -------------
